@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mermaids & Sirens</title>
+
+    <!-- Fairytale Font -->
+    <link href="https://fonts.googleapis.com/css2?family=MedievalSharp&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+<body class="page-mermaid">
+
+    <div class="maincontainer">
+
+        <!-- LEFT NAVIGATION -->
+        <div class="leftnav">
+            <a href="index.html">
+                <div class="homebtn"></div>
+            </a>
+            <a href="page1.html">
+                <div class="div2"></div>
+            </a>
+            <a href="page3.html">
+                <div class="div3"></div>
+            </a>
+            <a href="page4.html">
+                <div class="div4"></div>
+            </a>
+            <a href="page5.html">
+                <div class="div5"></div>
+            </a>
+            <a href="page7.html">
+                <div class="div6"></div>
+            </a>
+        </div>
+
+
+        <!-- MIDDLE COLUMN -->
+        <div class="middlebigcontainer">
+
+            <!-- HEADER BOX -->
+            <div class="top middle">
+                <h1>Mermaids and Sirens</h1>
+            </div>
+
+            <!-- BIG PARAGRAPH BOX -->
+            <div class="middlebox2">
+                <p>
+                    In the deep blue sea of Aquatica, mermaids and sirens dwell in underwater kingdoms filled with wonders and mysteries. Mermaids are known for their grace and beauty, while sirens are feared for their enchanting songs that can lure elves to their doom. Despite their differences, they coexist in the vast ocean depths, each playing a vital role in maintaining the balance of their marine realm.
+            </div>
+<div class="bottom-shimmer"></div>
+
+        </div>
+
+        <!-- RIGHT SIDE COLUMN -->
+        <div class="sidecontainer">
+
+            <div class="sidebox1"></div>
+
+            <div class="sidebox2">
+                <div class="photo-scroll">
+                    <img src="Images/Mermaid land.jpg" alt="">
+                    
+                </div>
+            </div>
+
+            <div class="sidebox3"></div>
+
+        </div>
+
+    <div class="fancy-bee">
+        <div class="bee-body"></div>
+        <div class="bee-wing wing-left"></div>
+        <div class="bee-wing wing-right"></div>
+        <div class="bee-trail"></div>
+    </div>
+
+
+    <!-- Sparkle Rainbow Cursor Trail Script -->
+    <script>
+        document.addEventListener("mousemove", function (e) {
+            const sparkle = document.createElement("div");
+            sparkle.className = "sparkle";
+
+            sparkle.style.left = e.pageX + "px";
+            sparkle.style.top = e.pageY + "px";
+
+            sparkle.style.backgroundColor = `hsl(${Math.random() * 360}, 100%, 60%)`;
+
+            document.body.appendChild(sparkle);
+
+            setTimeout(() => {
+                sparkle.remove();
+            }, 600);
+        });
+    </script>
+
+</body>
+
+</html>

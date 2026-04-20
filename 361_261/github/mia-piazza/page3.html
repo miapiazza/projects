@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gnomes & Goblins</title>
+
+    <!-- Fairytale Font -->
+    <link href="https://fonts.googleapis.com/css2?family=MedievalSharp&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+<body class="page-goblin">
+
+    <!-- MAIN FLEX CONTAINER -->
+    <div class="maincontainer">
+
+        <!-- LEFT NAVIGATION -->
+        <div class="leftnav">
+            <a href="index.html">
+                <div class="homebtn"></div>
+            </a>
+            <a href="page1.html">
+                <div class="div2"></div>
+            </a>
+            <a href="page3.html">
+                <div class="div3"></div>
+            </a>
+            <a href="page4.html">
+                <div class="div4"></div>
+            </a>
+            <a href="page5.html">
+                <div class="div5"></div>
+            </a>
+            <a href="page7.html">
+                <div class="div6"></div>
+            </a>
+        </div>
+
+        <!-- MIDDLE COLUMN -->
+        <div class="middlebigcontainer">
+
+            <!-- HEADER BOX -->
+            <div class="top middle">
+                <h1>Gnomes and Goblins</h1>
+            </div>
+
+            <!-- BIG PARAGRAPH BOX -->
+            <div class="middlebox2">
+                <p>
+                    In the land of Globtrim, gnomes and goblins live in close proximity, each maintaining their own
+                    distinct cultures and traditions. Despite their differences, they have learned to coexist
+                    peacefully, sharing resources and working together to protect their homeland from external threats.
+                    The gnomes, known for their wisdom and craftsmanship, often serve as mediators in disputes between
+                    the goblins with the creatures that enhabit Elvoria Fae. Even though the goblins are often seen as
+                    mischievous, they play a crucial role in maintaining the balance of their shared environment.
+                </p>
+                
+            </div>
+<div class="bottom-shimmer"></div>
+
+        </div> <!-- end of middlebigcontainer -->
+
+        <!-- RIGHT SIDE COLUMN -->
+        <div class="sidecontainer">
+
+            <div class="sidebox1"></div>
+
+            <div class="sidebox2">
+                <div class="photo-scroll">
+                    <img src="Images/Gnome land.jpg" alt="">
+                    
+                </div>
+            </div>
+
+            <div class="sidebox3"></div>
+
+        </div> <!-- end of sidecontainer -->
+
+    </div> <!-- end of maincontainer -->
+
+    <div class="fancy-bee">
+        <div class="bee-body"></div>
+        <div class="bee-wing wing-left"></div>
+        <div class="bee-wing wing-right"></div>
+        <div class="bee-trail"></div>
+    </div>
+
+    <!--  Sparkle Rainbow Cursor Trail Script -->
+    <script>
+        document.addEventListener("mousemove", function (e) {
+            const sparkle = document.createElement("div");
+            sparkle.className = "sparkle";
+
+            sparkle.style.left = e.pageX + "px";
+            sparkle.style.top = e.pageY + "px";
+
+            sparkle.style.backgroundColor = `hsl(${Math.random() * 360}, 100%, 60%)`;
+
+            document.body.appendChild(sparkle);
+
+            setTimeout(() => {
+                sparkle.remove();
+            }, 600);
+        });
+    </script>
+
+</body>
+
+</html>

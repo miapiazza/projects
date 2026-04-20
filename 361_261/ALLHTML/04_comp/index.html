@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Moving Poem</title>
+    <style>
+        body {
+            margin: 0;
+            overflow: hidden;
+            background-color: #f4f4f4;
+            font-family: Arial, sans-serif;
+        }
+
+        .marquee {
+            position: absolute;
+            white-space: nowrap;
+            animation: scroll-left 25s linear infinite;
+        }
+
+        @keyframes scroll-left {
+            0% {
+                transform: translateX(100%);
+            }
+
+            100% {
+                transform: translateX(-100%);
+            }
+        }
+
+        h1 {
+            text-align: center;
+        }
+
+        .poem {
+            display: inline-block;
+            text-align: center;
+            font-size: 20px;
+            padding: 40px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="marquee">
+        <div class="poem">
+            <h1><strong>Accepting One Another</strong></h1>
+            <p><i>We are not the same,</i></p>
+            <p><i>Not in creed, in colour or name.</i></p>
+            <p><i>Yet together we inhabit this earth,</i></p>
+            <p><i>We should value each other's worth.</i></p>
+            <p><i>Understanding we won't always agree,</i></p>
+            <p><i>For you are you and I am me.</i></p>
+            <p><i>Show no prejudice, exhibit no hate,</i></p>
+            <p><i>No animosity, no arguing, only debate.</i></p>
+            <p><i>Different opinions, different ideas,</i></p>
+            <p><i>A tapestry of people with a range of hopes and fears.</i></p>
+            <p><i>Sharing the same earth, moon and sun.</i></p>
+            <p><i>We share a common ground,</i></p>
+            <p><i>Laughter, tears, feelings profound.</i></p>
+            <p><i>Yet we won't always agree,</i></p>
+            <p><i>For you are you and I am me.</i></p>
+            <p><strong>- Mary V. Botten</strong></p>
+        </div>
+    </div>
+
+</body>
+
+</html>

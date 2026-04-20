@@ -1,0 +1,390 @@
+
+
+/* MAIN LAYOUT */
+.maincontainer {
+    display: flex;
+    flex-direction: row;
+    width: 100%;
+    height: 100vh;
+
+    
+}
+
+/* LEFT NAVIGATION */
+.leftnav {
+    display: flex;
+    flex-direction: column;
+    width: 20%;
+    height: 100%;
+    padding-top: 40px;
+    align-items: center;
+    gap: 10px;
+}
+
+.leftnav a {
+    text-decoration: none;
+}
+
+.leftnav div {
+    width: 120px;
+    height: 120px;
+    border: 1px solid black;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.leftnav div:hover {
+    transform: scale(1.08);
+    box-shadow: 0 0 8px rgba(0, 0, 0, 0.3);
+}
+
+/* ICON IMAGES */
+.homebtn {
+    background-image: url("Images/Home.PNG");
+}
+
+.div2 {
+    background-image: url(Images/IMG_0108.jpg);
+}
+
+.div3 {
+    background-image: url(Images/Gnomes.PNG);
+}
+
+.div4 {
+    background-image: url(Images/Mermaids.PNG);
+}
+
+.div5 {
+    background-image: url(Images/Angels.PNG);
+}
+
+.div6 {
+    background-image: url(Images/Witch\ .PNG);
+}
+
+.div7 {
+    background-image: url("Images/Witch\ .PNG");
+}
+
+.div8 {
+    background-image: url("icon7.jpg");
+}
+
+.div9 {
+    background-image: url("icon8.jpg");
+}
+
+/* MIDDLE COLUMN */
+.middlebigcontainer {
+    display: flex;
+    flex-direction: column;
+    width: 60%;
+    height: 100%;
+
+
+}
+
+/* HEADER BOX */
+.top.middle {
+    width: 90%;
+    height: 180px;
+    margin: 10px auto;
+    border: 1px solid black;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    border-radius: 8px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 10px;
+}
+
+/* font for header */
+.top.middle h1 {
+    font-family: 'MedievalSharp', cursive;
+    color: white;
+    font-size: 32px;
+    text-shadow: 0 0 6px black;
+    margin: 0;
+}
+
+/* BIG PARAGRAPH BOX */
+.middlebox2 {
+    width: 90%;
+    min-height: 300px;
+    margin: 10px auto;
+    border: 1px solid black;
+    background-color: rgba(255, 255, 255, 0.95);
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+/* font for paragraph */
+.middlebox2 p {
+    font-family: 'MedievalSharp', cursive;
+    font-size: 18px;
+    line-height: 1.6;
+    color: black;
+}
+
+/* RIGHT SIDE COLUMN */
+.sidecontainer {
+    display: flex;
+    flex-direction: column;
+    width: 40%;
+    height: 100%;
+
+
+}
+
+/* HORIZONTAL SCROLL PHOTO STRIP */
+.sidebox2 {
+    width: 80%;
+    height: 1000px;
+    margin: 10px auto;
+    border: 1px solid black;
+    background-color: rgba(255, 255, 255, 0.96);
+    overflow-x: auto;
+    overflow-y: auto;
+    padding: 10px;
+    white-space: nowrap;
+}
+
+.photo-scroll {
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+}
+
+.photo-scroll img {
+    height: 100%;
+    width: auto;
+    border-radius: 6px;
+    object-fit: contain;
+}
+
+/* Sparkle Cursor Trail */
+.sparkle {
+    position: absolute;
+    width: 10px;
+    height: 10px;
+    pointer-events: none;
+    border-radius: 50%;
+    transform: translate(-50%, -50%);
+    animation: sparkleFade 0.6s linear forwards;
+}
+
+@keyframes sparkleFade {
+    0% {
+        opacity: 1;
+        transform: translate(-50%, -50%) scale(1);
+    }
+
+    100% {
+        opacity: 0;
+        transform: translate(-50%, -50%) scale(0);
+    }
+}
+
+/* Fancy Gradient Bee Animation */
+.fancy-bee {
+    position: fixed;
+    bottom: 150px;
+    left: -80px;
+    width: 40px;
+    height: 40px;
+    animation: beeFlight 10s ease-in-out infinite;
+    pointer-events: none;
+    z-index: 9999;
+}
+
+/* Bee body with gradient + stripes */
+.bee-body {
+    width: 40px;
+    height: 28px;
+    background: linear-gradient(135deg, #ffeb3b, #ffb300);
+    border-radius: 50px;
+    border: 3px solid #000;
+    position: absolute;
+    top: 6px;
+    left: 0;
+    box-shadow: inset -5px 0 0 #000, inset -15px 0 0 #ffe864;
+}
+
+/* Wings */
+.bee-wing {
+    width: 22px;
+    height: 18px;
+    background: radial-gradient(circle, #ffffffcc, #ffffff55);
+    border-radius: 50%;
+    position: absolute;
+    top: -6px;
+    animation: wingFlap 0.25s ease-in-out infinite;
+    transform-origin: bottom center;
+    filter: blur(0.5px);
+}
+
+.wing-left {
+    left: 2px;
+    transform: rotate(-10deg);
+}
+
+.wing-right {
+    right: 2px;
+    transform: rotate(10deg);
+}
+
+/* Wing flapping animation */
+@keyframes wingFlap {
+
+    0%,
+    100% {
+        transform: scale(1) rotate(0deg);
+    }
+
+    50% {
+        transform: scale(1.15) rotate(10deg);
+    }
+}
+
+/* Bee flight path */
+@keyframes beeFlight {
+    0% {
+        transform: translateX(0) translateY(0) rotate(0deg);
+    }
+
+    20% {
+        transform: translateX(25vw) translateY(-40px) rotate(10deg);
+    }
+
+    40% {
+        transform: translateX(50vw) translateY(20px) rotate(-10deg);
+    }
+
+    60% {
+        transform: translateX(75vw) translateY(-30px) rotate(5deg);
+    }
+
+    80% {
+        transform: translateX(100vw) translateY(10px) rotate(-5deg);
+    }
+
+    100% {
+        transform: translateX(120vw) translateY(0) rotate(0deg);
+    }
+}
+
+/* Gradient Panning Animation */
+@keyframes gradientPan {
+    0% {
+        background-position: 0% 50%;
+    }
+
+    50% {
+        background-position: 100% 50%;
+    }
+
+    100% {
+        background-position: 0% 50%;
+    }
+}
+
+/* Underglow for All Main Containers */
+.top.middle,
+.middlebox2,
+.sidebox1,
+.sidebox2,
+.sidebox3,
+.leftnav div,
+.middlebigcontainer,
+.sidecontainer {
+    box-shadow: 0 0 20px 8px rgba(248, 232, 87, 0.55);
+}
+/* GOLD SHIMMER BOTTOM ANIMATION */
+.bottom-shimmer {
+    position: relative;
+    width: 100%;
+    height: 120px;
+    overflow: hidden;
+    background: transparent;
+}
+
+/* floating gold sparkles */
+.bottom-shimmer::before {
+    content: "";
+    position: absolute;
+    width: 200%;
+    height: 600%;
+    left: -50%;
+    top: -50%;
+
+    background-image:
+        radial-gradient(circle, rgba(255, 230, 150, 0.9) 3px, transparent 4px),
+        radial-gradient(circle, rgb(210, 167, 65) 3px, transparent 4px),
+        radial-gradient(circle, rgba(255, 200, 90, 0.5) 3px, transparent 4px);
+
+    background-size: 50px 50px, 80px 80px, 110px 110px;
+
+    animation: goldShimmer 10s linear infinite;
+    opacity: 0.8;
+}
+
+/* shimmer movement */
+@keyframes goldShimmer {
+    0% {
+        transform: translateX(0) translateY(10px);
+    }
+
+    100% {
+        transform: translateX(-25%) translateY(-10px);
+    }
+}
+/*  GRADIENT BACKGROUNDS */
+
+/* HOMEPAGE*/
+.page-home {
+    background: linear-gradient(120deg, #be6b8a, #f97777, #e2abab);
+    background-size: 300% 300%;
+    animation: gradientPan 14s ease-in-out infinite;
+}
+
+/* FAIRY PAGE */
+.page-fairy {
+    background: linear-gradient(120deg, #ffb3c5, #eeb280, #ffb3e6);
+    background-size: 300% 300%;
+    animation: gradientPan 14s ease-in-out infinite;
+}
+
+/* GOBLIN PAGE  */
+.page-goblin {
+    background: linear-gradient(120deg, #ccecbf, #133204, #d0f1c1);
+    background-size: 300% 300%;
+    animation: gradientPan 14s ease-in-out infinite;
+}
+
+/* MERMAID PAGE */
+.page-mermaid {
+    background: linear-gradient(120deg, #7fd8ff, #042c53, #7fd8ff);
+    background-size: 300% 300%;
+    animation: gradientPan 14s ease-in-out infinite;
+}
+
+/* ANGEL PAGE  */
+.page-angel {
+    background: linear-gradient(120deg, #fff4b3, #a67701, #fff4b3);
+    background-size: 300% 300%;
+    animation: gradientPan 14s ease-in-out infinite;
+}
+
+/* WITCH PAGE  */
+.page-witch {
+    background: linear-gradient(120deg, #eadcfd, #24043b, #b57bff);
+    background-size: 300% 300%;
+    animation: gradientPan 14s ease-in-out infinite;
+}

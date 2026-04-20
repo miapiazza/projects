@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Accepting One Another - Interactive Poem</title>
+
+    <style>
+        body {
+            font-family: 'Georgia', serif;
+            background-color: #f4f4f4;
+            text-align: center;
+            padding: 40px;
+            color:#333;
+        }
+
+        h1 {
+            margin-bottom: 30px;
+        }
+
+        .poem-line {
+            opacity: 0;
+            transition: opacity 1s ease, transform 0.5s ease;
+            transform: translateY(10px);
+            cursor: pointer;
+            margin: 8px 0;
+        }
+
+        .visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        .highlight {
+            background-color: rgba(255, 255, 0, 0.4);
+            border-radius: 5px;
+            padding: 3px 6px;
+        }
+
+        button {
+            margin: 15px 10px;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 20px;
+            background-color: #333;
+            color: white;
+            cursor: pointer;
+            font-size: 16px;
+            transition: 0.3s;
+        }
+
+        button:hover {
+            background-color: #555;
+        } 
+    </style>
+</head>
+
+<body>
+
+    <h1><strong>Accepting One Another</strong></h1>
+
+    <div id="poem">
+        <p class="poem-line"><i>We are not the same,</i></p>
+        <p class="poem-line"><i>Not in creed, in colour or name.</i></p>
+        <p class="poem-line"><i>Yet together we inhabit this earth,</i></p>
+        <p class="poem-line"><i>We should value each other's worth.</i></p>
+        <p class="poem-line"><i>Understanding we won't always agree,</i></p>
+        <p class="poem-line"><i>For you are you and I am me.</i></p>
+        <p class="poem-line"><i>Show no prejudice, exhibit no hate,</i></p>
+        <p class="poem-line"><i>No animosity, no arguing, only debate.</i></p>
+        <p class="poem-line"><i>Different opinions, different ideas,</i></p>
+        <p class="poem-line"><i>A tapestry of people with a range of hopes and fears.</i></p>
+        <p class="poem-line"><i>Sharing the same earth, moon and sun.</i></p>
+        <p class="poem-line"><i>We share a common ground,</i></p>
+        <p class="poem-line"><i>Laughter, tears, feelings profound.</i></p>
+        <p class="poem-line"><i>Yet we won't always agree,</i></p>
+        <p class="poem-line"><i>For you are you and I am me.</i></p>
+        <p class="poem-line"><strong>- Mary V. Botten</strong></p>
+    </div>
+
+    <button onclick="showNextLine()">Reveal Next Line</button>
+    <button onclick="resetPoem()">Restart</button>
+
+    <script>
+        let currentLine = 0;
+        const lines = document.querySelectorAll('.poem-line');
+
+        function showNextLine() {
+            if (currentLine < lines.length) {
+                lines[currentLine].classList.add('visible');
+                currentLine++;
+            }
+        }
+
+        function resetPoem() {
+            lines.forEach(line => {
+                line.classList.remove('visible');
+                line.classList.remove('highlight');
+            });
+            currentLine = 0;
+        }
+
+        // Highlight line when clicked
+        lines.forEach(line => {
+            line.addEventListener('click', () => {
+                line.classList.toggle('highlight');
+            });
+        });
+    </script>
+
+</body>
+
+</html>

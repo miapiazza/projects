@@ -1,0 +1,61 @@
+/* Fix for custom tags */
+p1,
+p2,
+p3,
+p4,
+p5,
+p6,
+p7,
+p8,
+p9,
+p10,
+p11,
+p12,
+p13,
+p14,
+p15 {
+    display: block;
+    margin: 6px 0;
+}
+
+/* Theme */
+body {
+    margin: 0;
+    padding: 50px;
+    background-color: #faf3e0;
+    font-family: "Courier New", monospace;
+    color: #2b2b2b;
+}
+
+h1 {
+    text-align: left;
+    border-bottom: 2px solid #c79a3b;
+    padding-bottom: 10px;
+    margin-bottom: 25px;
+}
+
+p1,
+p2,
+p3,
+p4,
+p5,
+p6,
+p7,
+p8,
+p9,
+p10,
+p11,
+p12,
+p13,
+p14,
+p15 {
+    line-height: 1.7;
+    text-indent: 20px;
+}
+
+strong {
+    display: block;
+    margin-top: 25px;
+    text-align: left;
+    font-style: italic;
+}

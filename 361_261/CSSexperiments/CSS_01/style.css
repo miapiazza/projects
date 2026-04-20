@@ -1,0 +1,43 @@
+/* Fix for custom tags */
+p1,
+p2,
+p3,
+p4,
+p5,
+p6,
+p7,
+p8,
+p9,
+p10,
+p11,
+p12,
+p13,
+p14,
+p15 {
+    display: block;
+    margin: 6px 0;
+}
+
+/* Theme */
+body {
+    margin: 0;
+    padding: 40px;
+    font-family: "Georgia", "Times New Roman", serif;
+    background: linear-gradient(135deg, #f5f7fa, #e4ecf7);
+    color: #222;
+}
+
+h1 {
+    text-align: center;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    margin-bottom: 30px;
+}
+
+strong {
+    display: block;
+    text-align: right;
+    margin-top: 20px;
+    font-size: 0.95rem;
+    letter-spacing: 1px;
+}
